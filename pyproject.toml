@@ -1,0 +1,7 @@
+[project]
+name = "DSA-Implementations"
+version = "0.1.0"
+description = "Data Structure and Algorithm Solution (leetcode)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
